@@ -1,36 +1,79 @@
-# Learn more https://docs.github.com/en/get-started/getting-started-with-git/ignoring-files
+# Learn more
+# https://docs.github.com/en/get-started/getting-started-with-git/ignoring-files
 
-# dependencies
+# =========================
+# Dependencies
+# =========================
 node_modules/
 
+# =========================
 # Expo
+# =========================
 .expo/
 dist/
 web-build/
 expo-env.d.ts
 
-# Native
+# =========================
+# React Native / Metro
+# =========================
+.metro-health-check*
 *.orig.*
+
+# =========================
+# Android / Gradle
+# =========================
+.gradle/
+android/.gradle/
+android/build/
+android/app/build/
+
+# =========================
+# Native signing / certificates
+# =========================
 *.jks
+*.keystore
 *.p8
 *.p12
 *.key
 *.mobileprovision
 
-# Metro
-.metro-health-check*
+# =========================
+# Environment / secrets
+# =========================
+.env
+.env.*
+!.env.example
 
-# debug
+# =========================
+# Debug / logs
+# =========================
 npm-debug.*
 yarn-debug.*
 yarn-error.*
+*.log
 
+# =========================
+# Python
+# =========================
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+
+# =========================
 # macOS
+# =========================
 .DS_Store
-*.pem
 
-# local env files
-.env*.local
-
-# typescript
+# =========================
+# TypeScript
+# =========================
 *.tsbuildinfo
+
+# =========================
+# IDE
+# =========================
+.idea/

@@ -1,28 +1,38 @@
 {
   "expo": {
-    "name": "dashboardPage",
+    "name": "Scam Sleuth",
     "slug": "dashboardPage",
     "version": "1.0.0",
     "orientation": "portrait",
-    "icon": "./assets/icon.png",
+    "icon": "./assets/scam-sleuth-gpt.png",
     "userInterfaceStyle": "light",
     "newArchEnabled": true,
     "splash": {
-      "image": "./assets/splash-icon.png",
+      "image": "./assets/Scam-Sleuth-splash-img.png",
       "resizeMode": "contain",
-      "backgroundColor": "#ffffff"
+      "backgroundColor": "#030707"
+    },
+        "androidStatusBar": {
+      "barStyle": "light-content",   
+      "backgroundColor": "#000000"    
     },
     "ios": {
       "supportsTablet": true
     },
     "android": {
       "adaptiveIcon": {
-        "foregroundImage": "./assets/adaptive-icon.png",
-        "backgroundColor": "#ffffff"
-      }
+        "foregroundImage": "./assets/scam-sleuth-gpt.png",
+        "backgroundColor": "#000000"
+      },
+      "package": "com.srinjay16.dashboardPage"
     },
     "web": {
       "favicon": "./assets/favicon.png"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "7b4b2f26-f6d0-4bd5-8079-f69044779ee7"
+      }
     }
   }
 }
